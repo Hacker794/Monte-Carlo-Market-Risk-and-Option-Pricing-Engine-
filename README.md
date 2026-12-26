@@ -10,12 +10,12 @@ The [Monte Carlo notebook](notebooks/day4_monte_carlo.ipynb) starts at 100, with
 
 | Terminal price statistic | Value |
 | --- | ---: |
-| 5th percentile | 75.51 |
-| Median | 106.00 |
-| Mean | 108.14 |
-| 95th percentile | 147.47 |
+| 5th percentile | 75.87 |
+| Median | 105.80 |
+| Mean | 108.00 |
+| 95th percentile | 147.52 |
 
-The theoretical mean is $100e^{0.08} \approx 108.33$, about 0.19 above the simulated mean. The mean exceeds the median because a small number of large outcomes pull the average up. The shaded band describes the simulated prices at each time step, not a confidence interval for the mean.
+The theoretical mean is $100e^{0.08} \approx 108.33$, about 0.33 above the simulated mean. The mean exceeds the median because a small number of large outcomes pull the average up. The shaded band describes the simulated prices at each time step, not a confidence interval for the mean.
 
 ## Run the notebooks
 
